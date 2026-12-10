@@ -73,6 +73,7 @@ jobs:
     permissions:
       contents: read
       packages: write
+      id-token: write
 
     steps:
       - run: '[[ "${{ needs.build.outputs.success }}" == "true" ]]'

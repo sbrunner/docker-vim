@@ -5,7 +5,7 @@ sbrunner/vim:latest:
   debian_13/bash: 5.2.37-2+b10
   debian_13/bsdutils: 1:2.41.5-0+deb13u1
   debian_13/ca-certificates: 20250419+deb13u1
-  debian_13/containerd: 1.7.24~ds1-6+deb13u1
+  debian_13/containerd: 1.7.24~ds1-6+deb13u2
   debian_13/coreutils: 9.7-3
   debian_13/cron: 3.0pl1-197
   debian_13/cron-daemon-common: 3.0pl1-197
